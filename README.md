@@ -2,11 +2,15 @@
 
 Keep navigation close at hand while members explore featured stories, server news and player rankings.
 
-[Download Sarnel 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Sarnel/releases/download/v5.1.0/Zonely-Sarnel-5.1.0-91af5e5e80d5ec4c.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Sarnel/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Sarnel 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Sarnel/releases/download/v5.1.1/Zonely-Sarnel-5.1.1-2d3b97a14cd306b3.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Sarnel/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Sarnel in light mode](preview/light.webp) | ![Sarnel in dark mode](preview/dark.webp) |
+| ![Sarnel in light mode](showcase/Sarnel-light.webp) | ![Sarnel in dark mode](showcase/Sarnel-dark.webp) |
+
+[Open the full light preview](showcase/Sarnel-light.webp) · [Open the full dark preview](showcase/Sarnel-dark.webp)
 
 ## Use Sarnel
 

@@ -1,7 +1,7 @@
 {
   "id": "Sarnel",
   "name": "Sarnel",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Keep navigation close at hand while members explore featured stories, server news and player rankings.",
   "public": true,
@@ -9,8 +9,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Src/Views/Themes/Sarnel/Assets/img/preview-light.png",
-  "previewDark": "/Files/Src/Views/Themes/Sarnel/Assets/img/preview-dark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "",
   "base": false,
