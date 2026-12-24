@@ -1,0 +1,43 @@
+{
+  "id": "Sarnel",
+  "name": "Sarnel",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Keep navigation close at hand while members explore featured stories, server news and player rankings.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Src/Views/Themes/Sarnel/Assets/img/preview-light.png",
+  "previewDark": "/Files/Src/Views/Themes/Sarnel/Assets/img/preview-dark.png",
+  "category": "game",
+  "extends": "",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "localizedDescriptions": {
+    "cs_CZ": "Výrazný motiv s postranní navigací.",
+    "de_DE": "Ein markantes Theme mit Seitennavigation.",
+    "en_US": "Keep navigation close at hand while members explore featured stories, server news and player rankings.",
+    "es_ES": "Un tema con carácter y navegación lateral.",
+    "fr_FR": "Un thème affirmé avec une navigation latérale.",
+    "hi_IN": "साइड नेविगेशन वाली आकर्षक थीम।",
+    "hu_HU": "Karakteres téma oldalsó navigációval.",
+    "it_IT": "Un tema deciso con navigazione laterale.",
+    "ja_JP": "サイドナビゲーションを備えた存在感のあるテーマ。",
+    "nb_NO": "Et særpreget tema med sidemeny.",
+    "nl_NL": "Een uitgesproken thema met zijnavigatie.",
+    "pl_PL": "Wyrazisty motyw z boczną nawigacją.",
+    "pt_BR": "Um tema marcante com navegação lateral.",
+    "ro_RO": "O temă îndrăzneață cu navigare laterală.",
+    "ru_RU": "Выразительная тема с боковой навигацией.",
+    "sv_SE": "Ett uttrycksfullt tema med sidomeny.",
+    "tr_TR": "Yan menülü, karakterli bir tema.",
+    "vi_VN": "Một giao diện cá tính với thanh điều hướng bên.",
+    "zh_CN": "带有侧边导航的鲜明主题。"
+  },
+  "previewAccent": "#a83752"
+}
